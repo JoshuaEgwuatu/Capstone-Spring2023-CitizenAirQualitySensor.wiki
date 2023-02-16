@@ -5,3 +5,5 @@ Welcome to the Capstone-Spring2023-CitizenAirQualitySensor wiki!
 b.png)
 
 ![pseudo code 2](https://user-images.githubusercontent.com/110966922/202583040-c28e27fe-c175-4287-a8cb-cefafbfe327
+<img width="382" alt="4G Connection" src="https://user-images.githubusercontent.com/110966922/219455699-98eec98f-c571-4faf-8f2e-6f461f0a780c.png">
+<img width="353" alt="Wifi Connection" src="https://user-images.githubusercontent.com/110966922/219455721-fe607bf9-ef33-4a89-9a90-1d2d1bd4f04f.png">
