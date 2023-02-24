@@ -8,3 +8,5 @@ b.png)
 
 <img width="350" alt="4G Connection" src="https://user-images.githubusercontent.com/110966922/219462337-5e72409b-17d1-4c59-8d68-eab86c8fda1f.png">
 <img width="432" alt="Wifi Connection" src="https://user-images.githubusercontent.com/110966922/219462340-b16763c0-cbe4-4803-ba0f-be77fbb212e4.png">
+![Wifi Module HTTP Server](https://user-images.githubusercontent.com/110966922/221247686-2bc1a8b8-0a40-409c-804d-ef23eedf323f.png)
+![Wifi Module Access Point](https://user-images.githubusercontent.com/110966922/221247710-097123f8-785a-4ec7-b119-68a5eb4fa8a0.png)
