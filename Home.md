@@ -14,3 +14,5 @@ Welcome to the Capstone-Spring2023-CitizenAirQualitySensor wiki!
 ![Wifi Module HTTP Server](https://user-images.githubusercontent.com/110966922/221247686-2bc1a8b8-0a40-409c-804d-ef23eedf323f.png)
 
 ![Wifi Module Access Point](https://user-images.githubusercontent.com/110966922/221247710-097123f8-785a-4ec7-b119-68a5eb4fa8a0.png)
+
+<img width="209" alt="Server Flow Chart" src="https://user-images.githubusercontent.com/110966922/221298770-8a3229b9-522d-4038-99cb-fc014aa2086b.png">
