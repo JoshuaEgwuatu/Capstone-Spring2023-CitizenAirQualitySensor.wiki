@@ -9,6 +9,12 @@ Welcome to the Capstone-Spring2023-CitizenAirQualitySensor wiki!
 
 <img width="350" alt="4G Connection" src="https://user-images.githubusercontent.com/110966922/219462337-5e72409b-17d1-4c59-8d68-eab86c8fda1f.png">
 
+![IMG_3342](https://user-images.githubusercontent.com/110966922/235371347-77daf7c2-6d4c-4b95-b047-a3c58fe7bd43.jpg)
+g…]()
+
+![IMG_3338](https://user-images.githubusercontent.com/110966922/235371363-7579b483-feda-4db6-a57d-4db74489859f.jpg)
+
+
 <img width="432" alt="Wifi Connection" src="https://user-images.githubusercontent.com/110966922/219462340-b16763c0-cbe4-4803-ba0f-be77fbb212e4.png">
 
 ![Wifi Module HTTP Server](https://user-images.githubusercontent.com/110966922/221247686-2bc1a8b8-0a40-409c-804d-ef23eedf323f.png)
